@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">FrameForge Test</string>
+
+    <!-- shared -->
+    <string name="price">£%1$.2f</string>
+    <string name="price_per_hour">£%1$.2f / per hour</string>
+
+    <!-- top bar titles -->
+    <string name="top_bar_home_title">FrameForge</string>
+    <string name="top_bar_bookings_title">My Engagements</string>
+    <string name="top_bar_checkout_title">Schedule Session</string>
+    <string name="top_bar_settings_title">Settings</string>
+    <string name="top_bar_service_details_title">Service Overview</string>
+
+    <!-- bottom bar navigation item titles -->
+    <string name="bottom_bar_nav_item_home_title">Explore</string>
+    <string name="bottom_bar_nav_item_bookings_title">Bookings</string>
+    <string name="bottom_bar_nav_item_settings_title">Settings</string>
+
+    <!-- onboarding screen -->
+    <string name="page_1_title">Strategic Technology Advisory</string>
+    <string name="page_2_title">Precision Infrastructure</string>
+    <string name="page_3_title">Accelerate Your Growth</string>
+    <string name="page_4_title">Results-Driven Expertise</string>
+    <string name="page_1_description">Work with certified technology leaders who translate complex IT challenges into clear, executable strategies for your organisation.</string>
+    <string name="page_2_description">From cloud-native architecture to enterprise security, we engineer resilient systems that scale with your ambition and protect what matters.</string>
+    <string name="page_3_description">Unlock measurable efficiency gains through process automation, data intelligence and digital transformation programmes tailored to your sector.</string>
+    <string name="page_4_description">Every engagement delivers tangible ROI — not slide decks. We stay involved from strategy through delivery to ensure lasting impact.</string>
+    <string name="next_button_title">CONTINUE</string>
+    <string name="start_button_title">GET STARTED</string>
+    <string name="skip_button_title">Skip intro</string>
+
+    <!-- home screen -->
+    <string name="services_state_empty_primary_text">No services available at this time</string>
+    <string name="button_view_details_text">View Details</string>
+
+    <!-- service details -->
+    <string name="service_image_description">Technology Service</string>
+    <string name="button_book_consultation_text">BOOK THIS SERVICE</string>
+    <string name="service_details_state_empty_primary_text">No details available for this service</string>
+
+    <!-- checkout screen -->
+    <string name="checkout_text_field_first_name">First Name</string>
+    <string name="checkout_text_field_last_name">Last Name</string>
+    <string name="checkout_text_field_email">Business Email</string>
+    <string name="button_confirm_booking_text">CONFIRM BOOKING</string>
+
+    <!-- bookings screen -->
+    <string name="bookings_state_empty_primary_text">No active engagements — explore our services and schedule a consultation</string>
+    <string name="booking_number">Ref #%1$s</string>
+    <string name="booking_customer">Client: %1$s %2$s</string>
+
+    <!-- cancel booking dialog -->
+    <string name="cancel_booking_dialog_title">Cancel This Engagement?</string>
+    <string name="clear_card_dialog_text">This will permanently remove the booking. You can always reschedule a new session afterwards.</string>
+
+    <!-- settings screen -->
+    <string name="settings_screen_company_label">Company</string>
+    <string name="settings_screen_version_label">Version</string>
+    <string name="settings_screen_customer_support_label">Client Support</string>
+    <string name="company_name">FrameForge Ltd</string>
+    <string name="app_version">1.0.0</string>
+    <string name="customer_support_link">https://frameforge.tech/</string>
+</resources>
